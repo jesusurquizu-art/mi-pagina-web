@@ -1,70 +1,29 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Coffee Project Dashboard & Reporte</title>
+    <title>Your Project Title Here</title>
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #f4f6f9;
+        body, html {
             margin: 0;
-            padding: 20px;
-            color: #333;
-        }
-        .container {
-            max-width: 1100px;
-            margin: 0 auto;
-            background: #ffffff;
-            padding: 30px;
-            border-radius: 8px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-        }
-        h1 {
-            text-align: center;
-            color: #111;
-            margin-bottom: 25px;
-        }
-        .pdf-container {
-            width: 100%;
-            height: 700px;
-            border-radius: 6px;
-            border: 1px solid #e0e0e0;
+            padding: 0;
+            height: 100%;
             overflow: hidden;
         }
-        .download-btn {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 10px 20px;
-            background-color: #0066cc;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-            font-weight: bold;
-        }
-        .download-btn:hover {
-            background-color: #0052a3;
-        }
-        .actions {
-            text-align: center;
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
         }
     </style>
 </head>
 <body>
 
-    <div class="container">
-        <h1>Coffee Project - Reporte PDF</h1>
-        
-        <!-- Visor interactivo del PDF -->
-        <div class="pdf-container">
-            <embed src="coffe.pdf" type="application/pdf" width="100%" height="100%" />
-        </div>
-
-        <!-- Botón para descargar el PDF por si el usuario está desde un móvil -->
-        <div class="actions">
-            <a href="coffe.pdf" download="coffe.pdf" class="download-btn">Descargar Reporte PDF</a>
-        </div>
-    </div>
+    <!-- PASTE YOUR POWER BI IFRAME EMBED CODE DIRECTLY BELOW THIS LINE -->
+    <iframe title="Dashboard_ACV" width="1140" height="541.25" src="https://app.powerbi.com/reportEmbed?reportId=722aaa69-3495-4b52-a4ba-3317fc0c021c&autoAuth=true&ctid=ee770b9b-8161-42de-adf3-b20a68b8ac7d" frameborder="0" allowFullScreen="true"></iframe>
+    
+    <!-- PASTE YOUR POWER BI IFRAME EMBED CODE DIRECTLY ABOVE THIS LINE -->
 
 </body>
 </html>
